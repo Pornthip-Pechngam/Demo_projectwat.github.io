@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+    <meta charset="UTF-8">
+    <title>สมัครกิจกรรม | วัดอุดมรังสี</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+
+    <!-- Bootstrap -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <style>
+        body {
+            background-image: url('mypic/พื้นหลัง.png');
+            background-size: cover;
+            background-position: center;
+            font-family: 'Sarabun', sans-serif;
+        }
+        .container {
+            background-color: rgba(101, 67, 33, 0.88);
+            padding: 40px;
+            border-radius: 25px;
+            color: #fff;
+        }
+        h2 {
+            color: #ffd700;
+            font-weight: bold;
+        }
+        .card img {
+            height: 200px;
+            object-fit: cover;
+        }
+    </style>
+</head>
+<body>
+
+<!--ACTIVITY DETAIL (MOCK)-->
+<div class="container mt-5">
+
+    <div class="text-end mb-3">
+        <a href="index.html" class="btn btn-secondary">⬅ กลับหน้าหลัก</a>
+    </div>
+
+    <h2 class="text-center mb-4">ปฏิบัติธรรม 2 วัน 1 คืน</h2>
+
+    <img src="mypic/activity5.jpg" class="img-fluid rounded mb-4" alt="กิจกรรมปฏิบัติธรรม">
+
+    <p>หลักสูตรสำหรับผู้เริ่มต้น ฝึกสติและสมาธิ เพื่อการใช้ชีวิตอย่างมีสติ</p>
+    <p><strong>วันที่:</strong> 10 มีนาคม 2568 – 11 มีนาคม 2568</p>
+    <p><strong>จำนวนที่รับ:</strong> 50 คน</p>
+    <p><strong>ลงทะเบียนแล้ว:</strong> 20 คน</p>
+
+    <div class="text-center my-4">
+        <button class="btn btn-warning btn-lg" disabled>
+            โหมด Demo (ไม่สามารถสมัครจริง)
+        </button>
+    </div>
+
+    <hr class="my-5">
+
+    <h2 class="text-center mb-4">สมัครกิจกรรมอื่น ๆ</h2>
+
+    <div class="row g-4">
+
+        <!-- Activity 1 -->
+        <div class="col-md-4">
+            <div class="card text-dark h-100">
+                <img src="mypic/activity1.jpg" class="card-img-top" alt="กิจกรรมวันอาทิตย์">
+                <div class="card-body">
+                    <h5 class="card-title">ปฏิบัติธรรมวันอาทิตย์</h5>
+                    <p class="card-text">เหมาะสำหรับผู้เริ่มต้น</p>
+                    <p>รับ 40 คน</p>
+                    <p>สมัครแล้ว 15 คน</p>
+                    <button class="btn btn-success w-100" disabled>สมัคร (Demo)</button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Activity 2 (FULL) -->
+        <div class="col-md-4">
+            <div class="card text-dark h-100">
+                <img src="mypic/activity2.jpg" class="card-img-top" alt="คอร์สเจริญสติ">
+                <div class="card-body">
+                    <h5 class="card-title">คอร์สเจริญสติ 3 วัน</h5>
+                    <p class="card-text">ฝึกสติแบบเข้มข้น</p>
+                    <p>รับ 30 คน</p>
+                    <p>สมัครแล้ว 30 คน</p>
+                    <span class="text-danger fw-bold">กิจกรรมเต็มแล้ว</span>
+                </div>
+            </div>
+        </div>
+
+        <!-- Activity 3 (EXPIRED) -->
+        <div class="col-md-4">
+            <div class="card text-dark h-100">
+                <img src="mypic/activity3.jpg" class="card-img-top" alt="กิจกรรมที่ผ่านมา">
+                <div class="card-body">
+                    <h5 class="card-title">ปฏิบัติธรรมพิเศษ</h5>
+                    <p class="card-text">กิจกรรมที่ผ่านมาแล้ว</p>
+                    <span class="text-danger fw-bold">หมดเขตรับสมัคร</span>
+                </div>
+            </div>
+        </div>
+
+    </div>
+</div>
+<!--ACTIVITY DETAIL (MOCK)-->
+
+</body>
+</html>
